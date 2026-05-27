@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreshta Jonnagoni | Premium Frontend Portfolio</title>
+  <meta name="description" content="Shreshta Jonnagoni - premium frontend portfolio with futuristic UI, 3D animations, and smooth motion design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader">
+    <div class="loader-inner">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+  <div class="cursor"></div>
+
+  <header class="topbar">
+    <div class="brand">Shreshta<span>.</span></div>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <p class="eyebrow">Premium portfolio for a modern creator</p>
+          <h1>Hi, I’m <span class="hero-name">Shreshta Jonnagoni</span> — building immersive web experiences.</h1>
+          <div class="hero-role">
+            <span>I'm a</span>
+            <span class="typewriter">Frontend Developer</span>
+          </div>
+          <p class="hero-text">I design and code refined digital products with 3D atmosphere, elegant motion, and premium interaction quality.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Download Resume</a>
+          </div>
+        </div>
+
+        <div class="hero-panel glass-card">
+          <div class="panel-top">
+            <span class="panel-dot"></span><span class="panel-dot"></span><span class="panel-dot"></span>
+          </div>
+          <div class="panel-content">
+            <div class="stats-grid">
+              <div>
+                <h3>08+</h3>
+                <p>Years crafting UI</p>
+              </div>
+              <div>
+                <h3>16</h3>
+                <p>Animations built</p>
+              </div>
+            </div>
+            <div class="panel-meta">
+              <p>Selected expertise</p>
+              <div class="chips">
+                <span>React</span><span>Three.js</span><span>GSAP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-float">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+
+      <div class="scene" id="scene">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-glow"></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid-single">
+        <div class="about-card glass-card">
+          <div class="profile-shot">
+            <img src="image/shreshta img.jpeg" alt="Shreshta Jonnagoni" />
+          </div>
+          <div class="about-card-content">
+            <h2>About Me</h2>
+            <p>I'm Shreshta Jonnagoni, a multidisciplinary frontend developer focused on modern web interfaces, motion systems, and immersive digital products.</p>
+            <div class="skill-badges">
+              <span>Motion Design</span><span>UI Systems</span><span>Performance</span><span>3D Interfaces</span>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span>Capabilities</span>
+          <h2>Advanced skillset for design-driven engineering</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-panel glass-card">
+            <h3>Frontend</h3>
+            <p>React, Vue, TypeScript, CSS-in-JS, responsive interfaces.</p>
+          </div>
+          <div class="skill-panel glass-card">
+            <h3>Backend</h3>
+            <p>Node.js, Express, API architecture, Firebase, serverless logic.</p>
+          </div>
+          <div class="skill-panel glass-card">
+            <h3>UI/UX</h3>
+            <p>Design systems, motion, product strategy, conversion-focused experiences.</p>
+          </div>
+          <div class="skill-panel glass-card">
+            <h3>Tools</h3>
+            <p>Figma, Git, Webpack, Vite, GSAP, Three.js.</p>
+          </div>
+        </div>
+        <div class="progress-grid">
+          <div class="progress-card glass-card">
+            <h4>Modern CSS</h4>
+            <div class="progress-bar"><span style="width: 92%"></span></div>
+          </div>
+          <div class="progress-card glass-card">
+            <h4>JS Animation</h4>
+            <div class="progress-bar"><span style="width: 88%"></span></div>
+          </div>
+          <div class="progress-card glass-card">
+            <h4>3D Experiences</h4>
+            <div class="progress-bar"><span style="width: 80%"></span></div>
+          </div>
+          <div class="progress-card glass-card">
+            <h4>Product Design</h4>
+            <div class="progress-bar"><span style="width: 86%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <span>Work</span>
+          <h2>Featured projects with immersive interactions</h2>
+        </div>
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="ui">UI/UX</button>
+          <button class="filter-btn" data-filter="app">App</button>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card glass-card" data-category="web">
+            <div class="project-preview"></div>
+            <div class="project-body">
+              <span>Web Application</span>
+              <h3>Expense Tracker</h3>
+              <p>A clean HTML-based expense tracker to log, categorize, and manage your daily spending with ease.</p>
+              <div class="project-actions">
+                <button class="btn btn-tertiary" data-modal="modal1">Details</button>
+                <div>
+                  <a href="#" class="icon-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  <a href="#" class="icon-link"><i class="fa-brands fa-github"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal" id="modal1" aria-hidden="true">
+      <div class="modal-panel glass-card">
+        <button class="modal-close" data-close><i class="fa-solid fa-xmark"></i></button>
+        <h3>Expense Tracker</h3>
+        <p>A straightforward HTML/CSS/JS expense tracker that lets you add, categorize, and delete transactions while keeping a running balance.</p>
+        <ul>
+          <li>Add income and expense entries</li>
+          <li>Category-based filtering</li>
+          <li>Live balance calculation</li>
+        </ul>
+      </div>
+    </div>
+
+
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <span>Testimonials</span>
+          <h2>Clients who love the details</h2>
+        </div>
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide glass-card testimonial-card">
+              <p>"The motion design and overall polish were game-changing for our product launch."</p>
+              <div class="author">
+                <div class="author-image"></div>
+                <div>
+                  <strong>Alex Carter</strong>
+                  <span>CEO, Flux Media</span>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide glass-card testimonial-card">
+              <p>"A premium portfolio experience with incredibly smooth transitions and visual depth."</p>
+              <div class="author">
+                <div class="author-image"></div>
+                <div>
+                  <strong>Sophia Lane</strong>
+                  <span>Founder, Pulse Labs</span>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide glass-card testimonial-card">
+              <p>"Highly responsive, beautifully designed, and technically excellent work."</p>
+              <div class="author">
+                <div class="author-image"></div>
+                <div>
+                  <strong>Ryan Cho</strong>
+                  <span>Product Lead, Neon Works</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container section-grid contact-grid">
+        <div class="contact-card glass-card">
+          <h2>Let’s build something memorable</h2>
+          <p>Have a project or collaboration in mind? Reach out and let’s create a digital experience with impact.</p>
+          <div class="contact-meta">
+            <div>
+              <span>Email</span>
+              <p>shreshtajonnagoni555@gmail.com</p>
+            </div>
+            <div>
+              <span>Phone</span>
+              <p>7569912721</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-behance"></i></a>
+            <a href="#"><i class="fa-brands fa-dribbble"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+        <form class="contact-form glass-card" id="contactForm">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your full name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="Your email address" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" placeholder="Tell me about your project" rows="5" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-feedback"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p>&copy; 2026 Nova Portfolio. Crafted with motion and precision.</p>
+      </div>
+      <button class="top-button" id="topButton" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+    </div>
+  </footer>
+
+  <script src="https://kit.fontawesome.com/a81368914c.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.40/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
